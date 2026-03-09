@@ -1,20 +1,14 @@
-# Dependencies
+# Node
 node_modules/
-
-# Build output
-dist/
+# build outputs
 build/
-
-# Environment variables
-.env
-
-# IDE files
-.vscode/
-.idea/
-
 # Logs
 *.log
-
-# OS files
+# Editor dirs
+.vscode/
+# Mac
 .DS_Store
-Thumbs.db 
+# TypeScript
+*.tsbuildinfo
+# Environment
+.env
