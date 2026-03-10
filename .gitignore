@@ -1,14 +1,23 @@
-# Node
 node_modules/
-# build outputs
 build/
-# Logs
+dist/
 *.log
-# Editor dirs
-.vscode/
-# Mac
-.DS_Store
-# TypeScript
-*.tsbuildinfo
-# Environment
+*.env
 .env
+.DS_Store
+.vscode/
+coverage/
+*.tsbuildinfo
+
+# macOS
+.DS_Store
+
+# IDEs
+.idea/
+
+# npm
+package-lock.json
+
+# compiled output
+lib/
+

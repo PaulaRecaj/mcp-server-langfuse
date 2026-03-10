@@ -103,3 +103,7 @@ The MCP Server is a work in progress and has some limitations:
 - List operations require fetching each prompt individually in the background to extract the arguments, this works but is not efficient
 
 Contributions are welcome! Please open an issue or a PR ([repo](https://github.com/langfuse/mcp-server-langfuse)) if you have any suggestions or feedback.
+
+## GitHub Actions Workflow
+
+A simple demonstration workflow has been added to `.github/workflows/github-actions-demo.yml` as part of the GitHub Actions quickstart. It runs on every `push` and prints environment information on a GitHub-hosted runner. Feel free to customize it for your CI needs.
